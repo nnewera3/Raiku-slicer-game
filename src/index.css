@@ -1,0 +1,66 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-montserrat;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+  canvas {
+    display: block;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-radial {
+    background-image: radial-gradient(circle at center, var(--tw-gradient-stops));
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 8px currentColor;
+  }
+  
+  .raiku-glow {
+    box-shadow: 0 0 10px theme('colors.raiku.neon'), 
+                0 0 20px theme('colors.raiku.neon'),
+                0 0 40px theme('colors.raiku.neon');
+  }
+  
+  .glass {
+    backdrop-filter: blur(10px);
+    background: rgba(192, 255, 56, 0.1);
+    border: 1px solid rgba(192, 255, 56, 0.3);
+  }
+}
+
+:root {
+  --background: 210 100% 1%;
+  --foreground: 220 100% 99%;
+  --card: 210 100% 1%;
+  --card-foreground: 220 100% 99%;
+  --popover: 210 100% 1%;
+  --popover-foreground: 220 100% 99%;
+  --primary: 220 100% 99%;
+  --primary-foreground: 210 100% 1%;
+  --secondary: 210 100% 5%;
+  --secondary-foreground: 220 100% 99%;
+  --muted: 210 100% 5%;
+  --muted-foreground: 220 20% 60%;
+  --accent: 210 100% 5%;
+  --accent-foreground: 220 100% 99%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 220 100% 99%;
+  --border: 210 100% 10%;
+  --input: 210 100% 10%;
+  --ring: 79 100% 61%;
+  --radius: 0.5rem;
+}
